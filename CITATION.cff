@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "Branching Functionals — Reproducibility Package (DEDT-88565)"
+abstract: >-
+  Code and results accompanying "Branching Functionals: Stochastic Decision
+  Support for Digital Twins."
+authors:
+  - family-names: Zeigler
+    given-names: Bernard P.
+  - family-names: Carter
+    given-names: ""
+  - family-names: Koertje
+    given-names: ""
+  - family-names: Kim
+    given-names: ""
+version: "1.0.0"
+date-released: "2026-12-03"
+# Fill in once the Zenodo archive is minted:
+doi: "10.5281/zenodo.XXXXXXX"
+url: "https://github.com/<org>/<repo>"
+preferred-citation:
+  type: article
+  title: "Branching Functionals: Stochastic Decision Support for Digital Twins"
+  authors:
+    - family-names: Zeigler
+      given-names: Bernard P.
+    - family-names: Carter
+      given-names: ""
+    - family-names: Koertje
+      given-names: ""
+    - family-names: Kim
+      given-names: ""
+  year: 2026
+  notes: "Manuscript DEDT-88565 (accepted)."

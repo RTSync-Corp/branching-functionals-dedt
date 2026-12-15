@@ -1,0 +1,10 @@
+Copyright (c) 2026 RTSync Corp. All rights reserved.
+
+This repository accompanies the paper "Branching Functionals: Stochastic
+Decision Support for Digital Twins" (manuscript DEDT-88565) and is made
+available so that readers may inspect the implementation and reproduce the
+reported results.
+
+No license to use, copy, modify, or distribute this software or its results is
+granted at this time. All rights are reserved by RTSync Corp. pending a
+licensing decision. For permissions, contact RTSync Corp.
